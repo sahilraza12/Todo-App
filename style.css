@@ -1,0 +1,33 @@
+/* * {
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;  
+    background-color: #222;  
+    font-family: "gilroy", sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: #555;
+    font-size: 10rem;
+    font-weight: 300;
+    user-select: none;
+} */
+
+.abcd {
+    width: 200px; 
+    height: 400px;
+    background-color: olive;
+}
